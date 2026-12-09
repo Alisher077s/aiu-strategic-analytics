@@ -11,11 +11,13 @@
 - [x] Git: 11 кезеңдік коммит; жабық репо Alisher077s/aiu-strategic-analytics құрылды, origin бапталды; PUSH ӘЛІ ЖАСАЛМАҒАН (пайдаланушы растауы күтілуде)
 - [x] Құпия деректерге скан: таза
 
-## Қалды
-1. Пайдаланушы растауынан кейін `git push -u origin main`, Actions күйін тексеру (gh run list)
-2. Қосымша скриншоттар: терминал (pytest, run_all), VS Code, GitHub репо, Actions (қолмен/Playwright)
-3. Есеп DOCX+PDF (python-docx; Times New Roman, A4; титул, мазмұн, 9 тарау, қосымшалар, сәйкестік кестесі) -> reports/
-4. Қорғау сценарийі (docs/defense_script_kz.md), ZIP (AIU_Strategic_Analytics.zip; .venv/.git жоқ)
-5. Негізгі нәтижелер: басым мәселе M1 (PI=4.55); WSM A3 жетекші, TOPSIS A4; Борда: A3=A1 тең -> екі кезеңді шешім
-## Ережелер
-Статистиканы ойдан шығармау; public қылмау; push алдында растау.
+## Қосымша орындалды (2026-12-09)
+- [x] Push жасалды (пайдаланушы растады), GitHub Actions: success (жабық репо)
+- [x] Есеп: reports/AIU_Strategic_Analytics_Sembek_Alisher_KZ.docx + .pdf (83 бет; PDF Chrome арқылы, мазмұн нөмірлері нақты); report_build/
+- [x] ZIP: AIU_Strategic_Analytics.zip; қорғау сценарийі docs/defense_script_kz.md
+
+## Қалды / ашық мәселелер
+1. Терминал, VS Code, GitHub репо/Actions скриншоттары жасалмады (жабық репо, терминалды жасанды түсірмеу үшін) — қолмен түсіру керек
+2. DOCX мазмұны Word-та ашқанда өрісті жаңартуды сұрайды (PDF-те нөмірлер дайын)
+3. Word AppleScript `save as` бұл құрылғыда жұмыс істемеді → PDF Chrome-мен жасалды
+4. Ескерту: DOCX пен PDF бір мазмұннан, бірақ беттеуі аздап ерекшеленуі мүмкін
