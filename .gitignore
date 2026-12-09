@@ -7,3 +7,7 @@ __pycache__/
 materials/
 *.pem
 *.key
+report_build/tmp/
+*.zip
+~$*
+.streamlit/secrets.toml

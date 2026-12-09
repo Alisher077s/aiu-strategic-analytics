@@ -1,0 +1,23 @@
+33 passed in 8.70s
+PASSED tests/test_analysis.py::test_ahp_consistency
+PASSED tests/test_analysis.py::test_correlation_requires_enough_points
+PASSED tests/test_analysis.py::test_excel_export
+PASSED tests/test_analysis.py::test_forecast_ordering_and_monotonic
+PASSED tests/test_analysis.py::test_growth_and_cagr
+PASSED tests/test_analysis.py::test_known_cagr_publications
+PASSED tests/test_analysis.py::test_missing_marker_not_zero
+PASSED tests/test_analysis.py::test_pest_priority_and_override
+PASSED tests/test_analysis.py::test_problems_at_least_five_and_priority
+PASSED tests/test_analysis.py::test_processed_data_valid
+PASSED tests/test_analysis.py::test_ratios
+PASSED tests/test_analysis.py::test_sensitivity_changes_with_weight
+PASSED tests/test_analysis.py::test_shares_sum_100
+PASSED tests/test_analysis.py::test_strategy_has_kpi_and_five_year_horizon
+PASSED tests/test_analysis.py::test_swot_weights_sum_per_quadrant
+PASSED tests/test_analysis.py::test_system_model
+PASSED tests/test_analysis.py::test_topsis_dominant_alternative
+PASSED tests/test_analysis.py::test_validate_detects_problems
+PASSED tests/test_analysis.py::test_weights_sum_and_normalization
+PASSED tests/test_analysis.py::test_wsm_topsis_ranges_and_alternatives
+PASSED tests/test_app.py::test_home_loads
+PASSED tests/test_app.py::test_page_renders[…]
