@@ -1,12 +1,21 @@
 # PROGRESS (жалғастыру үшін)
 Соңғы жаңарту: 2026-12-09
+
 ## Орындалды
-- [x] .venv + кітапханалар + Playwright chromium
-- [x] Қаріп/логотип assets/logo.png; алдыңғы жұмыс деректері data/raw/grants_2026_prev_summary.json (2026/27: 2019 грант, ОВПО 185)
-## Жоспар
-1. Дереккөздер (aiu.kz, stat.gov.kz, OpenAlex) -> data/sources.csv, data/processed/*.csv
-2. analysis/*.py  3. app.py (Streamlit, KZ)  4. pytest  5. Excel  6. screenshots (Playwright)
-7. GitHub (private, Alisher077s/aiu-strategic-analytics) — push алдында пайдаланушыдан растау сұрау
-8. Есеп docx/pdf, ZIP, қорғау сценарийі, сәйкестік кестесі
+- [x] .venv, кітапханалар, Playwright; логотип assets/logo.png
+- [x] Деректер: data/raw, data/processed, data/sources.csv (14 дереккөз), data_gaps.csv («Дерек қолжетімсіз»)
+- [x] analysis/: data_loader, statistics, forecasting, system_model, swot, pest, problem_analysis, decision_model, strategy, charts, export
+- [x] app.py (12 бөлім, Streamlit, KZ, өңделетін SWOT/PEST/салмақтар), run_all.py (22 график + Excel), run.command
+- [x] pytest: 33 тест өтті (tests/), Streamlit AppTest 12 бет
+- [x] 34 нақты скриншот: screenshots/dashboard (take_screenshots.py)
+- [x] Git: 11 кезеңдік коммит; жабық репо Alisher077s/aiu-strategic-analytics құрылды, origin бапталды; PUSH ӘЛІ ЖАСАЛМАҒАН (пайдаланушы растауы күтілуде)
+- [x] Құпия деректерге скан: таза
+
+## Қалды
+1. Пайдаланушы растауынан кейін `git push -u origin main`, Actions күйін тексеру (gh run list)
+2. Қосымша скриншоттар: терминал (pytest, run_all), VS Code, GitHub репо, Actions (қолмен/Playwright)
+3. Есеп DOCX+PDF (python-docx; Times New Roman, A4; титул, мазмұн, 9 тарау, қосымшалар, сәйкестік кестесі) -> reports/
+4. Қорғау сценарийі (docs/defense_script_kz.md), ZIP (AIU_Strategic_Analytics.zip; .venv/.git жоқ)
+5. Негізгі нәтижелер: басым мәселе M1 (PI=4.55); WSM A3 жетекші, TOPSIS A4; Борда: A3=A1 тең -> екі кезеңді шешім
 ## Ережелер
-Статистиканы ойдан шығармау; жоқ дерек = «Дерек қолжетімсіз»; public қылмау; push алдында растау.
+Статистиканы ойдан шығармау; public қылмау; push алдында растау.
